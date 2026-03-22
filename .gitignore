@@ -1,0 +1,19 @@
+# Vivado 生成文件
+*.jou
+*.log
+*.str
+*.webtalk
+*.wdb
+*.xml
+*.backup
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+EOF

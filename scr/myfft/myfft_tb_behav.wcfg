@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="myfft_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="myfft_tb" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="60130443fs"></ZoomStartTime>
+      <ZoomEndTime time="60209544fs"></ZoomEndTime>
+      <Cursor1Time time="76910000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="367"></NameColumnWidth>
+      <ValueColumnWidth column_width="90"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="27" />
+   <wave_markers>
+      <marker time="58380000" label="" />
+      <marker time="78840000" label="" />
+   </wave_markers>
+   <wvobject fp_name="/myfft_tb/Clk" type="logic">
+      <obj_property name="ElementShortName">Clk</obj_property>
+      <obj_property name="ObjectShortName">Clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/Reset_n" type="logic">
+      <obj_property name="ElementShortName">Reset_n</obj_property>
+      <obj_property name="ObjectShortName">Reset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/s_axis_config_tready" type="logic">
+      <obj_property name="ElementShortName">s_axis_config_tready</obj_property>
+      <obj_property name="ObjectShortName">s_axis_config_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/s_axis_data_tvalid" type="logic">
+      <obj_property name="ElementShortName">s_axis_data_tvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axis_data_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/s_axis_data_tready" type="logic">
+      <obj_property name="ElementShortName">s_axis_data_tready</obj_property>
+      <obj_property name="ObjectShortName">s_axis_data_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/s_axis_data_tlast" type="logic">
+      <obj_property name="ElementShortName">s_axis_data_tlast</obj_property>
+      <obj_property name="ObjectShortName">s_axis_data_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/m_axis_data_tuser" type="array">
+      <obj_property name="ElementShortName">m_axis_data_tuser[23:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tuser[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/m_axis_data_tvalid" type="logic">
+      <obj_property name="ElementShortName">m_axis_data_tvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/m_axis_data_tlast" type="logic">
+      <obj_property name="ElementShortName">m_axis_data_tlast</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/m_axis_status_tdata" type="array">
+      <obj_property name="ElementShortName">m_axis_status_tdata[7:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_status_tdata[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/event_frame_started" type="logic">
+      <obj_property name="ElementShortName">event_frame_started</obj_property>
+      <obj_property name="ObjectShortName">event_frame_started</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/event_tlast_unexpected" type="logic">
+      <obj_property name="ElementShortName">event_tlast_unexpected</obj_property>
+      <obj_property name="ObjectShortName">event_tlast_unexpected</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/event_tlast_missing" type="logic">
+      <obj_property name="ElementShortName">event_tlast_missing</obj_property>
+      <obj_property name="ObjectShortName">event_tlast_missing</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/event_status_channel_halt" type="logic">
+      <obj_property name="ElementShortName">event_status_channel_halt</obj_property>
+      <obj_property name="ObjectShortName">event_status_channel_halt</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/event_data_in_channel_halt" type="logic">
+      <obj_property name="ElementShortName">event_data_in_channel_halt</obj_property>
+      <obj_property name="ObjectShortName">event_data_in_channel_halt</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/event_data_out_channel_halt" type="logic">
+      <obj_property name="ElementShortName">event_data_out_channel_halt</obj_property>
+      <obj_property name="ObjectShortName">event_data_out_channel_halt</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/input_r" type="array">
+      <obj_property name="ElementShortName">input_r[15:0]</obj_property>
+      <obj_property name="ObjectShortName">input_r[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/input_i" type="array">
+      <obj_property name="ElementShortName">input_i[15:0]</obj_property>
+      <obj_property name="ObjectShortName">input_i[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/out_im1_f" type="array">
+      <obj_property name="ElementShortName">out_im1_f[15:0]</obj_property>
+      <obj_property name="ObjectShortName">out_im1_f[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/out_re1_f" type="array">
+      <obj_property name="ElementShortName">out_re1_f[15:0]</obj_property>
+      <obj_property name="ObjectShortName">out_re1_f[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/in_r" type="array">
+      <obj_property name="ElementShortName">in_r[0:1023][15:0]</obj_property>
+      <obj_property name="ObjectShortName">in_r[0:1023][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/in_i" type="array">
+      <obj_property name="ElementShortName">in_i[0:1023][15:0]</obj_property>
+      <obj_property name="ObjectShortName">in_i[0:1023][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/count" type="array">
+      <obj_property name="ElementShortName">count[11:0]</obj_property>
+      <obj_property name="ObjectShortName">count[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/data_finish_flag" type="logic">
+      <obj_property name="ElementShortName">data_finish_flag</obj_property>
+      <obj_property name="ObjectShortName">data_finish_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/fft_i_out" type="array">
+      <obj_property name="ElementShortName">fft_i_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_i_out[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/fft_q_out" type="array">
+      <obj_property name="ElementShortName">fft_q_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_q_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/myfft_tb/fft_abs" type="array">
+      <obj_property name="ElementShortName">fft_abs[32:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_abs[32:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+</wave_config>
